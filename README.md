@@ -13,3 +13,5 @@ Users interact with a React-based frontend featuring a Generator Dashboard, Pass
 ## 🛠 Tech Stack
 * **Frontend:** React, Vite, Firebase
 * **Backend:** Python (`app.py`), Multi-Agent Architecture
+
+part of our college project 
